@@ -10,4 +10,4 @@ Mixture-of-experts models increase model capacity while keeping computation spar
 
 The work appeared at NeurIPS 2024.
 
-[Read the paper](https://proceedings.neurips.cc/paper_files/paper/2024/hash/98bf3b8505c611ac21055dd9d355c66e-Abstract-Conference.html) · [Explore the code](https://github.com/hyhuang00/moe_inference)
+[Read the paper](https://proceedings.neurips.cc/paper_files/paper/2024/hash/98bf3b8505c611ac21055dd9d355c66e-Abstract-Conference.html)

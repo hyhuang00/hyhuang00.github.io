@@ -1,6 +1,7 @@
 ---
 layout: page
-title: news
+title: Updates
+description: Recent papers, open-source releases, and milestones.
 permalink: /news/
 ---
 
