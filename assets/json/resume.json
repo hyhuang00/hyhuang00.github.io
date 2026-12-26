@@ -22,9 +22,7 @@
       "institution": "Duke University",
       "area": "Computer Science",
       "studyType": "PhD",
-      "courses": [
-        "Advised by Cynthia Rudin and Benjamin C. Lee"
-      ]
+      "courses": ["Advised by Cynthia Rudin and Benjamin C. Lee"]
     },
     {
       "institution": "University of Michigan",
@@ -35,11 +33,7 @@
   "interests": [
     {
       "name": "Machine learning",
-      "keywords": [
-        "Interpretability",
-        "Dimensionality reduction",
-        "Efficient inference"
-      ]
+      "keywords": ["Interpretability", "Dimensionality reduction", "Efficient inference"]
     }
   ]
 }

@@ -48,5 +48,5 @@ jobs:
         uses: lycheeverse/lychee-action@v1.9.0
         with:
           fail: true
-          # removed md files that include liquid tags
-          args: --exclude-path README.md --exclude-path _pages/404.md --exclude-path _pages/blog.md --exclude-path _posts/2018-12-22-distill.md --verbose --no-progress './**/*.md' './**/*.html'
+          # exclude upstream al-folio docs, generated/demo html, and md files with liquid href tags
+          args: --exclude-path README.md --exclude-path CONTRIBUTING.md --exclude-path CUSTOMIZE.md --exclude-path FAQ.md --exclude-path INSTALL.md --exclude-path _pages/404.md --exclude-path _pages/blog.md --exclude-path _pages/projects.md --exclude-path _posts/2018-12-22-distill.md --exclude-path assets/plotly/demo.html --exclude-path lighthouse_results --verbose --no-progress './**/*.md' './**/*.html'

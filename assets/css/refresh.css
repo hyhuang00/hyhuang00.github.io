@@ -34,14 +34,19 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-h1, h2, h3 {
+h1,
+h2,
+h3 {
   letter-spacing: -0.03em;
   font-weight: 600;
 }
 
 a {
   text-underline-offset: 4px;
-  transition: color 150ms ease, border-color 150ms ease, background-color 150ms ease;
+  transition:
+    color 150ms ease,
+    border-color 150ms ease,
+    background-color 150ms ease;
 }
 
 a:hover {
@@ -644,7 +649,8 @@ footer.sticky-bottom {
   line-height: 1.7;
 }
 
-.table td, .table th {
+.table td,
+.table th {
   border-color: var(--global-divider-color);
 }
 
@@ -759,7 +765,9 @@ footer.sticky-bottom {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
+  *,
+  *::before,
+  *::after {
     animation: none !important;
     transition: none !important;
     scroll-behavior: auto !important;

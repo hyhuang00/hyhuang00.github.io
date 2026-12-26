@@ -5,7 +5,10 @@ layout: default
   <section class="home-hero" aria-labelledby="intro-title">
     <div class="hero-copy">
       <p class="eyebrow">ML Engineer · Google</p>
-      <h1 id="intro-title">{{ site.first_name }} {{ site.last_name }}</h1>
+      <h1 id="intro-title">
+        {{ site.first_name }}
+        {{ site.last_name }}
+      </h1>
       <p class="hero-statement">Efficient machine learning systems and interpretable learning.</p>
       <p class="hero-topics">{{ page.subtitle }}</p>
       <div class="hero-links">
@@ -16,9 +19,15 @@ layout: default
       </div>
     </div>
     {% if page.profile.image %}
-    <figure class="hero-portrait">
-      <img src="{{ page.profile.image | prepend: '/assets/img/' | relative_url }}" alt="Haiyang Huang" width="400" height="600" fetchpriority="high">
-    </figure>
+      <figure class="hero-portrait">
+        <img
+          src="{{ page.profile.image | prepend: '/assets/img/' | relative_url }}"
+          alt="Haiyang Huang"
+          width="400"
+          height="600"
+          fetchpriority="high"
+        >
+      </figure>
     {% endif %}
   </section>
   <section class="home-about" aria-labelledby="about-heading">
@@ -46,16 +55,22 @@ layout: default
     </div>
   </section>
   {% if page.selected_papers %}
-  <section class="home-section" aria-labelledby="papers-heading">
-    <div class="section-heading"><h2 id="papers-heading">Selected research</h2><a href="{{ '/publications/' | relative_url }}">All publications <span aria-hidden="true">↗</span></a></div>
-    {% include selected_papers.liquid %}
-  </section>
+    <section class="home-section" aria-labelledby="papers-heading">
+      <div class="section-heading">
+        <h2 id="papers-heading">Selected research</h2>
+        <a href="{{ '/publications/' | relative_url }}">All publications <span aria-hidden="true">↗</span></a>
+      </div>
+      {% include selected_papers.liquid %}
+    </section>
   {% endif %}
   {% if page.news and site.announcements.enabled and site.news.size > 0 %}
-  <section class="home-section" aria-labelledby="news-heading">
-    <div class="section-heading"><h2 id="news-heading">Updates</h2><a href="{{ '/news/' | relative_url }}">Archive <span aria-hidden="true">↗</span></a></div>
-    {% include news.liquid limit=true %}
-  </section>
+    <section class="home-section" aria-labelledby="news-heading">
+      <div class="section-heading">
+        <h2 id="news-heading">Updates</h2>
+        <a href="{{ '/news/' | relative_url }}">Archive <span aria-hidden="true">↗</span></a>
+      </div>
+      {% include news.liquid limit=true %}
+    </section>
   {% endif %}
   <section class="contact-panel" aria-labelledby="contact-heading">
     <div>
@@ -64,7 +79,9 @@ layout: default
       <p>Reach out on LinkedIn for research conversations and collaborations.</p>
     </div>
     <div class="contact-links">
-      <a class="button-primary" href="https://www.linkedin.com/in/{{ site.linkedin_username }}/">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+      <a class="button-primary" href="https://www.linkedin.com/in/{{ site.linkedin_username }}/"
+        >Connect on LinkedIn <span aria-hidden="true">↗</span></a
+      >
       <a href="https://orcid.org/{{ site.orcid_id }}">ORCID <span aria-hidden="true">↗</span></a>
       <a href="{{ site.dblp_url }}">DBLP <span aria-hidden="true">↗</span></a>
     </div>

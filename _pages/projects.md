@@ -6,6 +6,7 @@ description: Open-source tools for understanding data and improving machine lear
 nav: true
 nav_order: 3
 ---
+
 <div class="project-list">
 {% assign sorted_projects = site.projects | sort: 'importance' %}
 {% for project in sorted_projects %}

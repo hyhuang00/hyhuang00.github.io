@@ -1,0 +1,5 @@
+# Duke CS users server intermittently times out on automated HTTP checks
+^https://users\.cs\.duke\.edu/
+
+# UMich Wiens Lab returns HTTP 403 to automated/bot requests
+^https://wiens-group\.engin\.umich\.edu/

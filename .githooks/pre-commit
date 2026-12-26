@@ -1,0 +1,32 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+PRETTIER="./node_modules/.bin/prettier"
+
+if [ ! -x "$PRETTIER" ]; then
+  echo "Prettier not installed locally. Run 'npm ci' first so formatting matches CI." >&2
+  exit 1
+fi
+
+staged_clean=()
+staged_partial=()
+
+while IFS= read -r -d '' file; do
+  if git diff --quiet -- "$file"; then
+    staged_clean+=("$file")
+  else
+    staged_partial+=("$file")
+  fi
+done < <(git diff --cached --name-only -z --diff-filter=ACMR)
+
+if [ ${#staged_clean[@]} -gt 0 ]; then
+  "$PRETTIER" --write --ignore-unknown -- "${staged_clean[@]}"
+  git add -- "${staged_clean[@]}"
+fi
+
+if [ ${#staged_partial[@]} -gt 0 ]; then
+  if ! "$PRETTIER" --check --ignore-unknown -- "${staged_partial[@]}"; then
+    echo "Partially staged files above are not formatted. Run 'npm run format' and re-stage." >&2
+    exit 1
+  fi
+fi
